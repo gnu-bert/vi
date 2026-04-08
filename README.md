@@ -1,0 +1,2 @@
+# vi
+OpenBSD vi .exrc
